@@ -13,8 +13,17 @@
 ![License](https://img.shields.io/badge/License-GPL--3.0-FF243F?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/Offline-100%25-202124?style=for-the-badge)
 
-[![DOWNLOAD FRETV4R](https://img.shields.io/badge/DOWNLOAD-FRETV4R.exe-FF243F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0x1NGV4R/FRETV4R/releases/latest/download/FRETV4R.exe)
+<br>
 
+<a href="https://github.com/0x1NGV4R/FRETV4R/releases/latest/download/FRETV4R.exe">
+  <img src="https://img.shields.io/badge/DOWNLOAD-FRETV4R.exe-FF1235?style=for-the-badge&logo=github&logoColor=white" width="540" alt="DOWNLOAD FRETV4R">
+</a>
+
+<br>
+
+<strong>WINDOWS x64 · PORTABLE · FREE</strong>
+
+<br>
 **Free · Portable · No installation required**
 
 Built by a musician. Made for musicians.
