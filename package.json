@@ -1,6 +1,6 @@
 {
   "name": "fretv4r",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "FRETV4R — Guitar & Bass Toolkit",
   "author": "0x1NGV4R",
   "main": "main.js",
@@ -10,9 +10,9 @@
     "build:win": "node verify-audio.js && electron-builder --win portable --x64 --publish never"
   },
   "devDependencies": {
+    "7zip-bin": "5.2.0",
     "electron": "45.6.0",
-    "electron-builder": "26.18.1",
-    "7zip-bin": "5.2.0"
+    "electron-builder": "26.18.1"
   },
   "build": {
     "appId": "com.1ngv4r.fretv4r",
@@ -52,5 +52,9 @@
     }
   },
   "private": true,
-  "license": "GPL-3.0-only"
+  "license": "GPL-3.0-only",
+  "overrides": {
+    "tar": "8.0.5",
+    "minimatch": "11.0.10"
+  }
 }
