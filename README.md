@@ -1,34 +1,195 @@
-# FRETV4R
+ <div align="center">
 
-**Guitar & Bass Toolkit** · One app. Every string.
+<img src="assets/logo.png" width="420" alt="FRETV4R">
 
-Designed & developed by **0x1NGV4R**.
+# FRETV4R™
 
-Free and open-source software · GPL-3.0-only.
+### GUITAR & BASS TOOLKIT
 
-A focused, offline Windows toolkit for exploring the fretboard, playing scales and chords, tuning guitar or bass, and practicing with a metronome.
+**ONE APP. EVERY STRING.**
+
+![Version](https://img.shields.io/badge/Version-1.0.0-FF243F?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Windows-x64-202124?style=for-the-badge&logo=windows)
+![License](https://img.shields.io/badge/License-GPL--3.0-FF243F?style=for-the-badge)
+![Offline](https://img.shields.io/badge/Offline-100%25-202124?style=for-the-badge)
+
+[![DOWNLOAD FRETV4R](https://img.shields.io/badge/DOWNLOAD-FRETV4R.exe-FF243F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0x1NGV4R/FRETV4R/releases/latest/download/FRETV4R.exe)
+
+**Free · Portable · No installation required**
+
+Built by a musician. Made for musicians.
+
+</div>
+
+---
+
+## About
+
+**FRETV4R** is a free, open-source, offline toolkit designed for guitarists and bass players of all skill levels.
+
+Explore music theory, discover scales, learn chord shapes, experiment with alternative tunings, tune your instrument and practice — all within one application.
+
+No accounts. No subscriptions. No advertisements.
+
+## At a glance
+
+| Scales & Modes | Chord Types | Tuning Entries | Languages |
+| :---: | :---: | :---: | :---: |
+| **102** | **108** | **236** | **8** |
 
 ## Features
 
-- 102 scale entries and 108 chord-type entries, with international names and interval formulas.
-- 6–9-string guitar and 4–7-string bass; 236 named tuning entries (including aliases), plus custom tunings.
-- Interactive fretboard, scale boxes, overlays, note playback and highlighting.
-- Chord diagrams with fingering, barre and muted/open strings, arpeggios and harmonization.
-- Microphone/reference tuner, metronome, favorites, left-handed view and PNG export.
-- Eight selectable languages and an offline Quick Guide.
+### Interactive Fretboard
 
-## Windows
+- Full fretboard visualization
+- Scale positions and classical boxes
+- Three-notes-per-string patterns
+- Note and interval visualization
+- Synchronized audio playback
+- Scale comparison
+- Left-handed mode
 
-The portable x64 release is intended to run without installation, an external browser or Node.js. Download the EXE from Releases once a verified release exists. The executable is unsigned; Windows may display a SmartScreen warning. Do not bypass warnings for downloads from untrusted sources. Check the SHA-256 checksum against the official release.
+### Scale Library
 
-## Status
+- 102 scales and modes
+- Pentatonic, diatonic and exotic scales
+- Interval formulas and scale descriptions
+- Reverse scale finder
+- Interactive note playback
 
-Release candidate for private testing. The new dependency versions, actual recorded sound bank, Windows package, security audit and licensing review must be verified before publishing. See RELEASE-CHECKLIST.md. No public release has been created yet.
+### Chords & Harmony
 
-## Build locally
+- 108 chord types
+- Automatically generated chord voicings
+- Finger placement and barre visualization
+- Open and muted string indicators
+- Chord and arpeggio playback
+- Compatible scale discovery
 
-Extract into a new directory. Install Node.js LTS (22.12+ recommended), run BUILD-WINDOWS.bat and review the logs. The script downloads the pinned build dependencies and recorded FreePats samples, validates the bank, runs tests, builds the portable EXE and writes a checksum and npm audit report in dist/. Internet is needed for building, not for normal use. No automatic publication.
+### Instrument Support
 
-## Credits and privacy
+| Instrument | Supported strings |
+| --- | --- |
+| Guitar | 6, 7, 8, 9 |
+| Bass | 4, 5, 6, 7 |
 
-See COPYRIGHT.md, THIRD-PARTY-NOTICES.md and PRIVACY.md. Copyright © 2026 0x1NGV4R. No registered trademark is claimed. Original application code is licensed under GPL-3.0-only. See LICENSE and TRADEMARK.md. Third-party recordings and components retain their original licenses.
+- 236 named tuning entries, including aliases
+- Custom string tunings
+- Adjustable fret count
+- Automatic fretboard recalculation
+
+### Tuner & Metronome
+
+- Chromatic microphone tuner
+- Reference note playback
+- Adjustable tempo and time signature
+- Beat accents and tap tempo
+- Recorded electric guitar and bass sounds
+
+### Additional Tools
+
+- Favorites for scales, chords and tunings
+- PNG diagram export
+- Built-in Quick Guide
+- Multilingual interface
+- Fully offline operation
+
+## Supported Languages
+
+- English
+- Українська
+- Polski
+- Deutsch
+- Español
+- Português (Brasil)
+- Français
+- Русский
+
+## Download & Getting Started
+
+1. Download **[FRETV4R.exe](https://github.com/0x1NGV4R/FRETV4R/releases/latest/download/FRETV4R.exe)**.
+2. Launch the application.
+3. Select your instrument, string count and tuning.
+4. Start playing!
+
+### System Requirements
+
+- Windows x64
+- Audio output for playback
+- Optional microphone or audio interface for tuning
+
+No Node.js, external browser or internet connection is required for normal use.
+
+[View all releases](https://github.com/0x1NGV4R/FRETV4R/releases)
+
+### Security Notice
+
+The executable is currently unsigned. Windows SmartScreen may display a warning.
+
+Download FRETV4R only from its official GitHub repository. A SHA-256 checksum is provided with the release for integrity verification.
+
+## Privacy
+
+FRETV4R is designed to operate locally.
+
+- No user accounts
+- No telemetry
+- No advertising
+- Local microphone analysis
+- No internet connection required during normal use
+
+See [Privacy Policy](PRIVACY.md) for additional information.
+
+## Build from Source
+
+This section is intended for developers only.
+
+1. Clone or download this repository.
+2. Install Node.js LTS (22.12+ recommended).
+3. Run `BUILD-WINDOWS.bat`.
+4. Review the build and audit logs.
+5. Find the portable executable in the `dist` directory.
+
+An internet connection is required during the build process to retrieve dependencies and recorded audio resources.
+
+See [Release Checklist](RELEASE-CHECKLIST.md) for build verification and outstanding release checks.
+
+## Contributing
+
+Contributions, suggestions and bug reports are welcome.
+
+- [Report an issue](https://github.com/0x1NGV4R/FRETV4R/issues)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+
+## License & Credits
+
+The original application code is licensed under the **GNU General Public License v3.0 only**.
+
+Recorded instrument samples and third-party components retain their respective licenses.
+
+- [GPL-3.0 License](LICENSE)
+- [Copyright](COPYRIGHT.md)
+- [Trademark Policy](TRADEMARK.md)
+- [Third-Party Notices](THIRD-PARTY-NOTICES.md)
+- [Audio Credits](audio-source/RECORDED-CREDITS.txt)
+
+FRETV4R™ identifies the original project. No registered trademark is claimed.
+
+---
+
+<div align="center">
+
+### FRETV4R™
+
+**FREE. OPEN SOURCE. OFFLINE.**
+
+**ONE APP. EVERY STRING.**
+
+Designed & Developed by
+
+### 0x1NGV4R
+
+Copyright © 2026 0x1NGV4R
+
+</div>
