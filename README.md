@@ -32,6 +32,30 @@ Built by a musician. Made for musicians.
 
 ---
 
+## Screenshots
+
+### Interactive Fretboard
+Explore scales, intervals and notes across the entire fretboard.
+
+![FRETV4R Fretboard](screenshots/fretboard.jpg)
+
+### Chords & Harmony
+Discover chord voicings, finger positions and compatible scales.
+
+![FRETV4R Chords](screenshots/chords-harmony.jpg)
+
+### Chromatic Tuner
+Tune your guitar or bass using microphone input and reference tones.
+
+![FRETV4R Tuner](screenshots/tuner.jpg)
+
+### Instrument Configuration
+Choose your instrument, string count, tuning and fret count.
+
+![FRETV4R Instrument Setup](screenshots/instrument-setup.jpg)
+
+---
+
 ## About
 
 **FRETV4R** is a free, open-source, offline toolkit designed for guitarists and bass players of all skill levels.
