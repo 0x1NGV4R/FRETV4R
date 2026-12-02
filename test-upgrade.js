@@ -1,0 +1,3 @@
+const A=require('node:assert/strict'),E=require('./practical');
+let t=[40,45,50,55,59,64];let b=E.practical([0,7],11,t,24,4,0);A(b.some(v=>v.a.join(',')==='-1,2,4,4,-1,-1'),'B5 classic shape');A(E.fingering([-1,2,4,4,4,2]).barre);A(!E.fingering([1,2,3,4,5,6]));
+let total=0;for(let n of [4,5,6,7,8,9]){let t=Object.values(E.presets[n])[0];for(let c of [[0,7],[0,3,7],[0,4,7,10]])for(let r of [0,4,11])for(let v of E.practical(c,r,t,24)){A(v.spread<=4);A(v.a.every((f,i)=>f<0||c.includes(E.mod(t[i]+f-r))));A.equal(new Set(v.a.flatMap((f,i)=>f<0?[]:[E.mod(t[i]+f-r)])).size,c.length);A(new Set(v.fingers.filter(Boolean)).size<=4);total++}}console.log('PASS',total,'practical voicings across guitar/bass string counts');

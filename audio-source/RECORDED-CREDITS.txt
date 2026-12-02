@@ -1,0 +1,15 @@
+FRETV4R recorded instrument option — build-time sources
+
+Electric guitar: FSBS Electric Guitar Clean #1 (Fender), FreePats, release 2026-08-07.
+https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html
+https://github.com/freepats/electric-guitar-FSBS-clean
+
+Bass guitar: Bass Guitar YR (picked Yamaha RBX), Andrea Biasior; edited for FreePats by Roberto, release 2019-09-30.
+https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html
+https://github.com/freepats/electric-bass-YR
+
+Both are published under the CC0 1.0 public-domain dedication:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+prepare-audio.js retrieves the pinned upstream archives at BUILD time and converts selected WAV attack recordings (up to three variants per recorded key) to mono PCM16, 44.1 kHz, with peak normalization and a short tail fade. FRETV4R transposes the nearest available sample for pitches outside the recorded range; these are not exact recordings of every string or articulation. No runtime network requests.
+

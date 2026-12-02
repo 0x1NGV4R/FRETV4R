@@ -1,0 +1,3 @@
+# Branding policy
+
+FRETV4R and 0x1NGV4R identify the official project. No registered trademark status is claimed. The GPL license for application code does not grant separate trademark rights. You may truthfully refer to the project, identify the origin of a fork and retain required copyright and license notices. Do not imply endorsement or present a modified distribution as an official release. Use distinct branding for modified distributions. Original branding artwork is not offered under the code license; any applicable rights and statutory exceptions remain unaffected. This policy does not restrict rights granted by the GPL for application code.

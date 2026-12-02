@@ -1,0 +1,12 @@
+node_modules/
+dist/
+audio-cache/
+recorded-bank.js
+*.partial
+*.log
+.env
+*.pfx
+*.p12
+*.pem
+.DS_Store
+Thumbs.db

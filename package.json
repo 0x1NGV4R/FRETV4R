@@ -1,0 +1,56 @@
+{
+  "name": "fretv4r",
+  "version": "1.0.0",
+  "description": "FRETV4R — Guitar & Bass Toolkit",
+  "author": "0x1NGV4R",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test.js && node test-extras.js && node test-upgrade.js && node test-toolkit.js && node test-audio.js && node test-localization.js && node test-release.js",
+    "build:win": "node verify-audio.js && electron-builder --win portable --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.6.0",
+    "electron-builder": "26.18.1",
+    "7zip-bin": "5.2.0"
+  },
+  "build": {
+    "appId": "com.1ngv4r.fretv4r",
+    "productName": "FRETV4R",
+    "copyright": "Copyright © 2026 0x1NGV4R",
+    "files": [
+      "main.js",
+      "index.html",
+      "engine.js",
+      "app.js",
+      "style.css",
+      "assets/**/*",
+      "extras-engine.js",
+      "extras.js",
+      "practical.js",
+      "upgrade.js",
+      "session.js",
+      "audio-source/**/*",
+      "library-plus.js",
+      "toolkit.js",
+      "recorded-bank.js",
+      "locale-extra.js",
+      "COPYRIGHT.md",
+      "THIRD-PARTY-NOTICES.md",
+      "PRIVACY.md",
+      "LICENSE",
+      "TRADEMARK.md"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": "portable",
+      "artifactName": "FRETV4R.exe",
+      "signAndEditExecutable": true
+    },
+    "portable": {
+      "requestExecutionLevel": "user"
+    }
+  },
+  "private": true,
+  "license": "GPL-3.0-only"
+}
